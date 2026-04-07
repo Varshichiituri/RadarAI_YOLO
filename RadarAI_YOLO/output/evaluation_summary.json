@@ -1,0 +1,8 @@
+{
+  "model": "F:\\RadarAI_YOLO\\runs\\radar_airplane_v17\\weights\\best.pt",
+  "mAP50": 0.6504,
+  "mAP50_95": 0.3466,
+  "precision": 0.6175,
+  "recall": 0.687,
+  "f1": 0.6504
+}

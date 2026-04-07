@@ -1,0 +1,22 @@
+# ============================================
+# Radar Airplane Detection — YOLO Dataset Config
+# File: dataset/radar_airplane.yaml
+# ============================================
+
+# Root path to your dataset folder
+# Update this to the FULL path where your RadarAI_YOLO folder is
+# Example (Windows): C:/Users/YourName/Desktop/RadarAI_YOLO/dataset
+# Example (Linux/Mac): /home/yourname/RadarAI_YOLO/dataset
+path: F:\RadarAI_YOLO\dataset
+
+# Relative paths to image folders (inside 'path' above)
+train: train/images
+val:   valid/images
+test:  test/images
+
+# Number of classes
+nc: 1
+
+# Class names (index matches folder/label class ID)
+names:
+  0: airplane

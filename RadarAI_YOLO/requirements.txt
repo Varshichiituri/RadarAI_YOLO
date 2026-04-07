@@ -1,0 +1,26 @@
+# ============================================================
+# RadarAI YOLO Project - Requirements
+# ============================================================
+
+# Core deep learning & YOLO
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing & radar filters
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0          # uniform_filter (used in Lee, Kuan filters)
+Pillow>=9.5.0
+
+# SAR/Radar toolkit
+findpeaks>=2.5.0       # lee_filter, frost_filter, kuan_filter, lee_sigma_filter
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Data & config
+pandas>=2.0.0
+PyYAML>=6.0
+tqdm>=4.65.0
